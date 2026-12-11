@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+  </head>
+  <body>
+    <h3>Parul University</h3>
+    <h4>Student Registration form</h4>
+    <h5>Department of Computer Science & Engineering</h5>
+    
+<fieldset>
+        <legend>Personal Information</legend>
+      <form action="form.html" method="post">
+        <label for="name"> FullName:</label>
+        <input type="text" id="name" name="name" required /><br /><br />
+
+        <label for="eroll">Enrollment number:</label>
+        <input type="tel" id="eroll" name="eroll" required /><br />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required /><br />
+
+        <label for="phone">Mobile number:</label>
+        <input type="tel" id="phone" name="phone" required /><br />
+        <label for="dob"> Date of birth: </label>
+        <input type="date" id="dob" name="dob" required /><br />
+        <label for="gender"> Gender: </label>
+        <input type="radio" id="male" name="gender" value="male" required />
+        <label for="male"> Male </label>
+        <input type="radio" id="female" name="gender" value="female" required />
+        <label for="female"> Female </label>
+        <br>
+        <label for="address"> Address: </label>
+        <textarea
+          id="address"
+          name="address"
+          rows="4"
+          cols="50"
+          required
+        ></textarea
+        ><br />
+        
+</fieldset>
+      
+   
+    
+<fieldset>
+      <legend>Academic Information</legend>
+      
+        <label for="branch">branch: </label>
+        <select id="branch" name="branch" required>
+          <option value="">Select Branch</option>
+          <option value="cse">Computer Science & Engineering</option>
+          <option value="it">Information Technology</option>
+          <option value="ece">
+            Electronics & Communication Engineering
+          </option></select
+        ><br />
+
+        <label for="semester"> Semester: </label>
+        <select id="semester" name="semester" required>
+          <option value="">Select Semester</option>
+          <option value="1">1st Semester</option>
+          <option value="2">2nd Semester</option>
+          <option value="3">3rd Semester</option>
+          <option value="4">4th Semester</option>
+          <option value="5">5th Semester</option>
+          <option value="6">6th Semester</option>
+          <option value="7">7th Semester</option>
+          <option value="8">8th Semester</option></select
+        ><br />
+
+        <label for="skills">Technical Skills </label>
+        <input type="checkbox" id="skills" name="skills" value="HTML" />
+        <label for="skills">HTML</label>
+        <input type="checkbox" id="skills" name="skills" value="CSS" />
+        <label for="skills">CSS</label>
+        <input type="checkbox" id="skills" name="skills" value="JavaScript" />
+        <label for="skills">JavaScript</label>
+        <input type="checkbox" id="skills" name="skills" value="Java" />
+        <label for="skills">Python</label>
+        <input type="checkbox" id="skills" name="skills" value="Python" />
+            <br>
+        <label for="git"> GitHub Public Profile </label>
+        <input type="url" id="git" name="git" required /><br />
+        <br>
+        <label for="resume"> Upload Resume: </label>
+        <input
+          type="file"
+          id="resume"
+          name="resume"
+          accept=".pdf,.doc,.docx"
+          required
+        ><br>
+        <br>
+        <hr>
+        <label for="submit">Submit</label>
+        <input type="submit" value="Submit"><br> <br>
+      
+        </fieldset>
+    </form>
+  </body>
+</html>
